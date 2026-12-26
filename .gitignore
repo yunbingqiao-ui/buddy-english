@@ -3,3 +3,5 @@ node_modules/
 *.log
 .wbapp_*.genie
 .DS_Store
+
+.workbuddy/

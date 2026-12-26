@@ -1,0 +1,14 @@
+{
+  "name": "buddy-english-backend",
+  "version": "1.0.0",
+  "description": "Buddy英语乐园后端：讯飞语音识别 + DeepSeek 对话代理",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "ws": "^8.16.0"
+  }
+}

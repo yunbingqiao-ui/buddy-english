@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: buddy-english
+    runtime: node
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: XF_APPID
+        sync: false
+      - key: XF_API_KEY
+        sync: false
+      - key: XF_API_SECRET
+        sync: false
